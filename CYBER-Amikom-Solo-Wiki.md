@@ -1,1 +1,1 @@
-# Welcome to the Mengapa-GitHub-Organisasi-CYBER-Amikom-Solo-dibuat-dan-FAQ wiki!
+# Selamat Datang di Wiki Organisasi GitHub UKM CYBER
